@@ -1,0 +1,205 @@
+/* Shared styles for every recipe page */
+
+body {
+    background-color:#EADBC8;
+    margin:0;
+    display:flex;
+    flex-direction:column;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:16px;
+}
+
+img {
+    border-radius:10px;
+}
+
+
+/* Top bar */
+
+.home {
+    background-color:#B5C18E;
+    color:white;
+    font-size:15px;
+    height:100px;
+    display:flex;
+    justify-content:flex-end;
+    align-items:flex-end;
+    padding:10px;
+}
+
+.home a {
+    color:white;
+    text-decoration:none;
+}
+
+
+/* The two cards: description on the left, ingredients on the right */
+
+.container {
+    margin-top:20px;
+    display:flex;
+    flex-direction:row;
+    gap:30px;
+    padding:30px;
+    justify-content:center;
+}
+
+.sidebar,
+.recipe {
+    background-color:#f1f1f1;
+    border-radius:10px;
+    width:700px;
+    min-height:700px;
+}
+
+.card-title {
+    color:white;
+    font-size:26px;
+    background-color:#B5C18E;
+    height:80px;
+    display:flex;
+    align-items:flex-end;
+    padding:10px;
+    border-radius:10px 10px 0 0;
+}
+
+.image-and-savory {
+    display:flex;
+    flex-direction:row;
+    margin-top:40px;
+    gap:10px;
+    padding:20px;
+    align-items:center;
+}
+
+.description {
+    background-color:#B5C18E;
+    color:white;
+    border-radius:10px;
+    width:400px;
+    padding:20px;
+}
+
+
+/* Ingredients */
+
+.list {
+    padding:30px;
+}
+
+.list-title {
+    color:#B5C18E;
+    font-size:20px;
+    padding:10px;
+    text-align:center;
+}
+
+ul {
+    background-color:#B5C18E;
+    color:white;
+    border-radius:10px;
+    list-style-type:square;
+    padding:20px;
+}
+
+.list ul {
+    padding-left:40px;
+}
+
+.goldendoodle {
+    display:block;
+    margin:30px auto 0;
+}
+
+
+/* Prep and cook times */
+
+.prep-container {
+    display:flex;
+    justify-content:center;
+}
+
+.prep {
+    display:flex;
+    gap:30px;
+    list-style-type:none;
+}
+
+
+/* Step by step */
+
+.footer {
+    min-height:800px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.steps {
+    background-color:#f1f1f1;
+    width:1230px;
+    min-height:500px;
+    border-radius:10px;
+}
+
+.another-container {
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+ol {
+    color:white;
+    background-color:#B5C18E;
+    border-radius:10px;
+    padding:20px 20px 20px 40px;
+}
+
+.enjoy {
+    background-color:#B5C18E;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+    border-radius:10px;
+    padding:20px;
+}
+
+
+/* Copyright bar */
+
+.katsus-kitchen {
+    background-color:#B5C18E;
+    color:white;
+    height:100px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+@media (max-width: 1000px) {
+    .container {
+       flex-direction:column;
+       
+    }
+
+    .image-and-savory {
+      flex-direction:column;
+    }
+
+    .sidebar, .recipe, .steps, .description {
+        width:auto;
+    
+    }
+
+    img {
+        max-width:100%;
+        height:auto;
+    }
+
+    .prep {
+        flex-direction:column;
+        gap:10px;
+    }
+}

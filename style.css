@@ -59,7 +59,6 @@ body {
 .chef-bap {
     display:flex;
     flex-direction:column;
-    height:700px;
     padding:30px;
     gap:30px;
     align-items:center;
@@ -72,7 +71,6 @@ body {
     max-width:700px;
     display:flex;
     border-radius:10px;
-    height:800px;
     flex-direction:column;
 
 
@@ -82,7 +80,6 @@ body {
 .recipes-container {
     background-color:#F1F1F1;
     max-width:700px;
-    height:800px;
     display:flex;
     flex-direction:column;
     border-radius:10px;
@@ -99,6 +96,7 @@ body {
     padding:20px;
     justify-content:center;
     margin-top:30px;
+    align-items:flex-start;
 }
 
 
@@ -142,6 +140,7 @@ body {
     max-width:478px;
     gap:80px;
     margin-top:20px;
+    padding:0 40px;
 }
 
 
@@ -230,4 +229,19 @@ a {
 
 img {
     border-radius:10px;
+}
+
+@media (min-width: 1000px) {
+    .container {
+        flex-direction: row;
+        align-items:flex-start;
+    }
+
+    .chef-bap {
+        flex-direction: row;
+    }
+    .navigate {
+    width:auto;
+    margin-left:auto;
+}
 }
